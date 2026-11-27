@@ -362,23 +362,42 @@
   ],
   "projects": [
     {
+      "name": "Wastebook",
+      "description": "Personal notes workspace where you capture without thinking, and scripts and Claude sort, link and remind (the name comes from bookkeeping: the waste book was the rough daybook written before posting to the ledger). Obsidian-compatible Markdown vault with wikilinks, backlinks, block references, properties, JSON Canvas boards, a graph and full revision history in a live-preview CodeMirror editor. Capture of links, voice memos (server-side Whisper transcription), screenshots and tasks from a Chrome extension, a Mac menu-bar app and an iPhone Shortcut, landing in an inbox where suggestions are reviewed before anything changes. Tasks in plain English or Italian with recurrence, calendar, iCalendar feed and Web Push. PDFs and arXiv papers converted by a self-hosted sidecar (Docling, OCR, KaTeX) and read step by step beside the original page, with highlights flowing into reading notes, a tutor that never reads ahead, quizzes, spaced review and text to speech. Sandboxed Lua scripts and an agent that asks before it writes; AI runs on each user's own Anthropic key, and a remote MCP server with OAuth lets Claude and ChatGPT work with the vault. Passkeys and two-factor authentication, strict CSP, SSRF-safe fetching and per-user isolation tested end to end.",
+      "startDate": "2026-09",
+      "roles": [
+        "Founder & Developer"
+      ],
+      "keywords": [
+        "Elixir",
+        "Phoenix LiveView",
+        "PostgreSQL",
+        "Oban",
+        "Python",
+        "Lua",
+        "Anthropic Claude",
+        "MCP",
+        "OAuth 2.0",
+        "S3"
+      ]
+    },
+    {
       "name": "SlashFeed",
-      "description": "Designed and built a full-featured RSS/Atom feed reader from scratch, documented publicly via a build-in-public blog. Born as an experiment to test LLMs and agents in the context of a real SaaS. Features a reliable feed-fetching pipeline (Oban workers, RabbitMQ, ETag/Last-Modified conditional fetching), full-text search with PostgreSQL `pg_trgm`, AI summarisation via local LLM inference (Ollama), per-user MCP endpoints for LLM clients (Claude, Cursor, Zed), OAuth 2.0/OpenID Connect server (`boruta_auth`), WebAuthn/passkey authentication (`wax_`), newsletter inboxes, podcast support, reading statistics, and a Progressive Web App.",
+      "description": "Private, algorithm-free RSS/Atom reader for the open web (your attention, your rules): no ads, no tracking, self-hostable. Born as an experiment to test LLMs and agents in a real SaaS, documented via a build-in-public blog. Reading with categories, read-later and named reading boards, Kanban-style decks, highlights with notes, podcasts, email newsletters and a full-content scraper for truncated feeds. Discovery through an open RSS Feed Index with thousands of feeds, automatic feed discovery and keyword sources (Google News, Reddit, YouTube, Mastodon). Smart reading with a priority ranking learned locally from what users actually read, near-duplicate collapsing, smart views and muting. A chat agent and agentic feeds on a local LLM (Ollama), a per-user MCP server, generative charts and a visual automation engine with webhooks, push and email. Reading insights (heatmaps, streaks, best time to read) and a Studio that analyses subscriptions as a corpus. REST, Fever, Miniflux and Google Reader compatible APIs, OPML, an iOS app, browser extensions and a PWA. Production side: passkeys and TOTP, an OAuth 2.0 server, SSRF protection on every outbound fetch, circuit breakers and node roles for scaling.",
       "startDate": "2026-04",
       "roles": [
         "Founder & Developer"
       ],
       "keywords": [
         "Elixir",
-        "Phoenix",
-        "LiveView",
+        "Phoenix LiveView",
         "PostgreSQL",
-        "RabbitMQ",
         "Oban",
+        "ClickHouse",
         "Ollama",
         "MCP",
         "OAuth 2.0",
-        "WebAuthn"
+        "REST APIs"
       ],
       "url": "https://slashfeed.app/"
     },
@@ -394,7 +413,7 @@
     }
   ],
   "meta": {
-    "lastModified": "2026-10",
+    "lastModified": "2026-11",
     "canonical": "resume.tex"
   }
 }
